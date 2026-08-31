@@ -1,16 +1,12 @@
-## Hi there 👋
+<h1 align="center">¡Hola! Soy Francisco 👋</h1>
 
-<!--
-**franciscosaenz/franciscosaenz** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  Ingeniero Agrónomo (Universidad EARTH) trabajando como <strong>Geospatial Lead</strong> en la industria cafetalera, con base en Heredia, Costa Rica 🇨🇷. Aplico drones, LiDAR y datos satelitales en agricultura de precisión, estimación de carbono y monitoreo de deforestación (EUDR). Actualmente aprendiendo <strong>remote sensing con series temporales satelitales</strong> y <strong>Python para análisis geoespacial</strong>. 📫 Contacto: <a href="https://www.linkedin.com/in/francisco-antonio-s%C3%A1enz-granados-147595a0/">LinkedIn</a> · <a href="mailto:saenz.franciscoantonio@gmail.com">Email</a>
+</p>
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p align="center">
+  <a href="https://www.python.org/"><img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" /></a>
+  <a href="https://qgis.org/"><img src="https://img.shields.io/badge/QGIS-589632?style=flat-square&logo=qgis&logoColor=white" /></a>
+  <a href="https://www.pix4d.com/"><img src="https://img.shields.io/badge/Pix4D-00A3E0?style=flat-square&logoColor=white" /></a>
+  <a href="https://www.terrasolid.com/"><img src="https://img.shields.io/badge/TerraSolid-4B4B4B?style=flat-square&logoColor=white" /></a>
+</p>
