@@ -1,7 +1,10 @@
 <h1 align="center">¡Hola! Soy Francisco 👋</h1>
 
 <p align="center">
-  Ingeniero Agrónomo (Universidad EARTH) trabajando como <strong>Geospatial Lead</strong> en la industria cafetalera, con base en Heredia, Costa Rica 🇨🇷. Aplico drones, LiDAR y datos satelitales en agricultura de precisión, estimación de carbono y monitoreo de deforestación (EUDR). Actualmente aprendiendo <strong>remote sensing con series temporales satelitales</strong> y <strong>Python para análisis geoespacial</strong>. 📫 Contacto: <a href="https://www.linkedin.com/in/francisco-antonio-s%C3%A1enz-granados-147595a0/">LinkedIn</a> · <a href="mailto:saenz.franciscoantonio@gmail.com">Email</a>
+  Ingeniero Agrónomo (Universidad EARTH) trabajando como <strong>Geospatial Lead</strong> en la industria cafetalera, con base en Heredia, Costa Rica. Aplico drones, LiDAR y datos satelitales en agricultura de precisión, estimación de carbono y monitoreo de deforestación (EUDR). Actualmente aprendiendo <strong>remote sensing con series temporales satelitales</strong> y <strong>Python para análisis geoespacial</strong>.
+</p>
+<p align="center">
+  📫 Contacto: <a href="https://www.linkedin.com/in/francisco-antonio-s%C3%A1enz-granados-147595a0/">LinkedIn</a> · <a href="mailto:saenz.franciscoantonio@gmail.com">Email</a>
 </p>
 
 <p align="center">
